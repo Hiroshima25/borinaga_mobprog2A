@@ -1,10 +1,12 @@
+import 'package:borinaga_mobprog/screens/newsfeed_screen.dart';
+import 'package:borinaga_mobprog/screens/notification_screen.dart';
 import 'package:borinaga_mobprog/screens/profile_screen.dart';
 import 'package:borinaga_mobprog/widgets/custom_text.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../constants.dart';
 import 'post_card.dart';
-import 'custom_info.dart';
+import '../widgets/custom_info.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
