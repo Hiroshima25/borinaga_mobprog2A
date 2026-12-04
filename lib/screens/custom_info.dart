@@ -34,7 +34,7 @@ class NotificationScreen extends StatelessWidget {
       'name': 'Red Ranger',
       'description': 'mentioned you in a comment.',
       'date': '1 hour ago',
-      'image': 'assets/images/redranger.jpg',
+      'image': 'assets/images/red ranger.jpg',
     },
     {
       'name': 'Superboy',
@@ -58,7 +58,7 @@ class NotificationScreen extends StatelessWidget {
       'name': 'Red Ranger',
       'description': 'shared a memory with you.',
       'date': '5 hours ago',
-      'image': 'assets/images/redranger.jpg',
+      'image': 'assets/images/red ranger.jpg',
     },
     {
       'name': 'Clayface',
@@ -88,7 +88,7 @@ class NotificationScreen extends StatelessWidget {
       'name': 'Red Ranger',
       'description': 'liked your comment.',
       'date': '2 days ago',
-      'image': 'assets/images/redranger.jpg',
+      'image': 'assets/images/red ranger.jpg',
     },
     {
       'name': 'Iceman',
